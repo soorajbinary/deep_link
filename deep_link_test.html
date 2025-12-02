@@ -1,4 +1,10 @@
-<script>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Link Test</title>
+
+    <script>
   function openApp() {
     // Read orderId dynamically from URL params
     const urlParams = new URLSearchParams(window.location.search);
@@ -18,3 +24,11 @@
     }, 1200);
   }
 </script>
+</head>
+
+<body onload="openApp()">
+    <h2>Testing app redirect...</h2>
+    <p>If your app opens, deep link is working.</p>
+    <p>If nothing happens, your intent filter is not matching.</p>
+</body>
+</html>
