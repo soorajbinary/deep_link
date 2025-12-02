@@ -1,0 +1,20 @@
+<script>
+  function openApp() {
+    // Read orderId dynamically from URL params
+    const urlParams = new URLSearchParams(window.location.search);
+    const orderId = urlParams.get("orderId");
+
+    // Safety fallback
+    const id = orderId ?? "0";
+
+    let deepLink = "stma://order/detail?orderId=" + id;
+
+    window.location = deepLink;
+
+    setTimeout(function () {
+      console.log("Fallback triggered");
+      // Optionally redirect to Play Store
+      // window.location = "https://play.google.com/store/apps/details?id=com.yourapp";
+    }, 1200);
+  }
+</script>
